@@ -1,26 +1,26 @@
 {
- "updated": 1797885951,
+ "updated": 1797886322,
  "targets": [
   {
    "name": "Assistant platform",
    "url": "https://askmy.church/health",
    "ok": true,
    "code": 200,
-   "ms": 909
+   "ms": 1353
   },
   {
    "name": "Pricing",
    "url": "https://askmy.church/pricing",
    "ok": true,
    "code": 200,
-   "ms": 568
+   "ms": 191
   },
   {
    "name": "Marketing site",
    "url": "https://visiongenesisai.com/",
    "ok": true,
    "code": 200,
-   "ms": 108
+   "ms": 142
   }
  ]
 }
