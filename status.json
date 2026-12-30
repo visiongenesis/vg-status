@@ -1,19 +1,19 @@
 {
- "updated": 1798651541,
+ "updated": 1798651966,
  "targets": [
   {
    "name": "Assistant platform",
    "url": "https://askmy.church/health",
    "ok": true,
    "code": 200,
-   "ms": 199
+   "ms": 586
   },
   {
    "name": "Pricing",
    "url": "https://askmy.church/pricing",
    "ok": true,
    "code": 200,
-   "ms": 406
+   "ms": 423
   },
   {
    "name": "Marketing site",
